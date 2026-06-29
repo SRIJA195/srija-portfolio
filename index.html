@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srija Bandari</title>
+
+  <!-- Google Fonts: Poppins (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Srija<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home"      class="nav-link">Home</a></li>
+        <li><a href="#about"     class="nav-link">About</a></li>
+        <li><a href="#skills"    class="nav-link">Skills</a></li>
+        <li><a href="#projects"  class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact"   class="nav-link">Contact</a></li>
+      </ul>
+      <!-- Hamburger for mobile -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </label>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <!-- Decorative blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Hello, world — I'm</p>
+        <h1 class="hero-name">Srija<br /><span class="gradient-text">Bandari</span></h1>
+        <p class="hero-title">
+          Software Engineer &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; AI Enthusiast
+        </p>
+        <p class="hero-intro">
+          I craft intelligent, scalable digital experiences — blending clean code
+          with cutting-edge AI to solve real-world problems and deliver products
+          that people actually enjoy using.
+        </p>
+        <div class="hero-cta">
+          <a href="Srija_Resume.pdf" class="btn btn-primary">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fa-solid fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile image with animated ring -->
+      <div class="hero-image-wrap">
+        <div class="orbit-ring"></div>
+        <div class="profile-circle">
+          <div class="profile-placeholder">
+            <img src="Srija_Profile.jpeg" alt="Srija Bandari" class="profile-img">
+          </div>
+        </div>
+        <!-- Floating badges -->
+        <div class="badge badge-top">
+          <i class="fa-solid fa-code"></i> Full Stack
+        </div>
+        <div class="badge badge-bottom">
+          <i class="fa-solid fa-brain"></i> AI 
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card glass">
+          <div class="about-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Who I Am</h3>
+          <p>
+            I'm Srija Bandari, a final-year Computer Science Engineering student passionate about software development, AI, and building modern web applications.
+        </div>
+        <div class="about-card glass">
+          <div class="about-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h3>What Drives Me</h3>
+          <p>
+           I'm driven by curiosity, continuous learning, and the excitement of solving real-world problems through technology and innovation.
+           </p>
+        </div>
+        <div class="about-card glass">
+          <div class="about-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>Where I'm Headed</h3>
+          <p>
+            I'm working toward becoming a skilled Software Engineer, specializing in Full-Stack Development and Artificial Intelligence while continuously learning and growing.
+          </p>
+        </div>
+      </div>
+
+      <!-- Quick stats -->
+      <div class="stats-row">
+        <div class="stat">
+          <span class="stat-number gradient-text">8.83</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number gradient-text">4+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number gradient-text">10+</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number gradient-text">100%</span>
+          <span class="stat-label">Commitment</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Programming Languages -->
+        <div class="skill-category glass">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-terminal skill-cat-icon"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-category glass">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-layer-group skill-cat-icon"></i>
+            <h3>WEB DEVELOPMENT</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">React</span>
+            <!--<span class="skill-tag">Tailwind CSS</span>-->
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-server skill-cat-icon"></i>
+            <h3>Data Structures & Algorithms</h3>
+          </div>
+          <!--<div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express.js</span>
+            <span class="skill-tag">Django</span>
+          </div>
+        </div>
+
+        <!-- Backend 
+        <div class="skill-category glass">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-server skill-cat-icon"></i>
+            <h3>Backend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express.js</span>
+            <span class="skill-tag">Django</span>
+          </div>
+        </div>
+
+        <!-- Databases 
+        <div class="skill-category glass">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-database skill-cat-icon"></i>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">MySQL</span>
+          </div>
+        </div>
+
+        <!-- AI / ML 
+        <div class="skill-category glass skill-category--wide">
+          <div class="skill-cat-header">
+            <i class="fa-solid fa-microchip skill-cat-icon"></i>
+            <h3>AI &amp; Machine Learning</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">TensorFlow</span>
+            <span class="skill-tag">OpenCV</span>
+          </div>
+        </div>-->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Things I've built</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card glass">
+          <div class="project-number">01</div>
+          <div class="project-icon-wrap">
+            <i class="fa-solid fa-robot project-icon"></i>
+          </div>
+          <h3 class="project-title">AI Career Guidance Platform</h3>
+          <p class="project-desc">
+            An intelligent platform that analyses a user's skills, interests, and
+            academic background to recommend personalised career paths, learning
+            resources, and job opportunities — powered by machine learning models.
+          </p>
+          <div class="project-tags">
+            <span>React</span>
+            <span>TypeScript</span>
+            <span>Tailwind CSS</span>
+            <span>Supabase</span>
+            <span>PostgreSQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/SRIJA195/hack24-nextstep" class="btn-sm btn-sm-outline">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="#" class="btn-sm btn-sm-primary">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card glass">
+          <div class="project-number">02</div>
+          <div class="project-icon-wrap">
+            <i class="fa-solid fa-road project-icon"></i>
+          </div>
+          <h3 class="project-title">Lane Detection via Computer Vision</h3>
+          <p class="project-desc">
+            A real-time road lane detection system using OpenCV and edge-detection
+            algorithms. Identifies lane boundaries from video streams and overlays
+            visual guidance — a foundational component for ADAS systems.
+          </p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>OpenCV</span>
+            <span>NumPy</span>
+            <span>Computer Vision</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/SRIJA195/lane-detection-cv" class="btn-sm btn-sm-outline">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="#" class="btn-sm btn-sm-primary">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+            </a>
+          </div>
+        </article>
+
+        <!--  Project 3 
+        <article class="project-card glass">
+          <div class="project-number">03</div>
+          <div class="project-icon-wrap">
+            <i class="fa-solid fa-mug-hot project-icon"></i>
+          </div>
+          <h3 class="project-title">MERN Café E-Commerce Website</h3>
+          <p class="project-desc">
+            A full-featured café e-commerce application with product listings,
+            cart management, secure user authentication, order tracking, and an
+            admin dashboard — built end-to-end on the MERN stack.
+          </p>
+          <div class="project-tags">
+            <span>MongoDB</span>
+            <span>Express.js</span>
+            <span>React</span>
+            <span>Node.js</span>
+            <span>JWT</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-sm btn-sm-outline">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="#" class="btn-sm btn-sm-primary">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+            </a>
+          </div>
+        </article>
+
+        <!-- Project 4 
+        <article class="project-card glass">
+          <div class="project-number">04</div>
+          <div class="project-icon-wrap">
+            <i class="fa-solid fa-comments project-icon"></i>
+          </div>
+          <h3 class="project-title">Feedback Analysis using NLP</h3>
+          <p class="project-desc">
+            A sentiment analysis tool that processes customer feedback using
+            Natural Language Processing to classify sentiment, extract key themes,
+            and generate visual insight dashboards for business stakeholders.
+          </p>
+          <div class="project-tags">
+            <span>Python</span>
+            <span>NLP</span>
+            <span>NLTK</span>
+            <span>Flask</span>
+            <span>Chart.js</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-sm btn-sm-outline">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="#" class="btn-sm btn-sm-primary">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+            </a>
+          </div>
+        </article> -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Academic background</span>
+        <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+      </div>
+
+      <!-- Vertical timeline -->
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <div class="timeline-year">2023 – 2027</div>
+            <div class="timeline-badge">B.Tech — CSE</div>
+            <h3 class="timeline-inst">Malla Reddy Engineering College</h3>
+            <p class="timeline-detail">Bachelor of Technology in Computer Science &amp; Engineering</p>
+            <div class="timeline-score">
+              <i class="fa-solid fa-star"></i> CGPA: <strong>8.83 / 10</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <div class="timeline-year">2021 – 2023</div>
+            <div class="timeline-badge">Intermediate</div>
+            <h3 class="timeline-inst">TS Model School &amp; Jr College</h3>
+            <p class="timeline-detail">MPC Stream — Mathematics, Physics &amp; Chemistry</p>
+            <div class="timeline-score">
+              <i class="fa-solid fa-star"></i> Percentage: <strong>94.6%</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <div class="timeline-year">2021</div>
+            <div class="timeline-badge">SSC</div>
+            <h3 class="timeline-inst">ZP High School</h3>
+            <p class="timeline-detail">Secondary School Certificate — All Subjects</p>
+            <div class="timeline-score">
+              <i class="fa-solid fa-star"></i> Percentage: <strong>100%</strong>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's connect</span>
+        <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+        <p class="section-subtitle">
+          I'm currently open to new opportunities. Whether you have a question,
+          a project idea, or just want to say hi — my inbox is always open.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="mailto:srijabandari@30gmail.com" class="contact-card glass">
+          <div class="contact-icon-wrap">
+            <i class="fa-solid fa-envelope"></i>
+          </div>
+          <h3>Email</h3>
+          <p>srijabandari30@gmail.com</p>
+        </a>
+
+        <a href="tel:+91 6300493582" class="contact-card glass">
+          <div class="contact-icon-wrap">
+            <i class="fa-solid fa-phone"></i>
+          </div>
+          <h3>Phone</h3>
+          <p>+91 6300493582</p>
+        </a>
+
+        <a href="https://www.linkedin.com/in/srija-bandari-3494b6358/" target="_blank" rel="noopener" class="contact-card glass">
+          <div class="contact-icon-wrap">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </div>
+          <h3>LinkedIn</h3>
+          <p>linkedin.com/in/srija-bandari-3494b6358/</p>
+        </a>
+
+        <a href="https://github.com/SRIJA195" target="_blank" rel="noopener" class="contact-card glass">
+          <div class="contact-icon-wrap">
+            <i class="fa-brands fa-github"></i>
+          </div>
+          <h3>GitHub</h3>
+          <p>github.com/SRIJA195</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-inner container">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>Srija<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-copy">
+         2026 Srija Bandari. Crafted with <i class="fa-solid fa-heart footer-heart"></i>
+      </p>
+      <div class="footer-socials">
+        <a href="https://github.com/SRIJA195"   target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/srija-bandari-3494b6358/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:srijabandari30@gmail.com" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
